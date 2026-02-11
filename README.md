@@ -120,3 +120,4 @@ const menuItems = [
 
 © 2026 Kafe.uz. Barcha huquqlar himoyalangan.
 "# Oson-sayt" 
+"# Oson-sayt" 
